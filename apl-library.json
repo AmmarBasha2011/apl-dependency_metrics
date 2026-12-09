@@ -1,20 +1,20 @@
 {
-  "name": "dependency_metrics",
-  "package": "dependency-metrics",
-  "version": "1.0.0",
-  "title": "مكتبة dependency_metrics — مكتبة dependency_metrics للغة APL للغة APL",
-  "description": "مكتبة dependency_metrics للغة APL. كلمات عربية للغة APL تلف حزمة dependency_metrics.",
-  "entry": "dependency_metrics_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dependency-metrics"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dependency_metrics"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dependency_metrics"
+ "name": "dependency_metrics",
+ "package": "dependency-metrics",
+ "version": "1.0.0",
+ "title": "مكتبة dependency_metrics للغة APL",
+ "description": "مكتبة dependency_metrics للغة APL. كلمات عربية للغة APL تلف حزمة dependency_metrics.",
+ "entry": "dependency_metrics_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dependency-metrics"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dependency_metrics"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dependency_metrics"
 }
