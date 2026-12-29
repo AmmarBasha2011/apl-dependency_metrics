@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة dependency_metrics للغة APL
 
 مكتبة dependency_metrics للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dependency_metrics`.
